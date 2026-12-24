@@ -1,0 +1,11 @@
+{
+  "entrypoint": "index.mjs",
+  "files": [
+    {
+      "path": "index.mjs",
+      "url": "https://raw.githubusercontent.com/takos-inc/homer/f21d8d9200718afbc3744d9d7edcb50954e5b5d1/deploy/takoform-edge-v2/artifacts/worker/index.mjs",
+      "sha256": "7c2fc95f0911dfb8ba7b213ee274cab9fa14fe09d6066b7696b4f363a83a218b",
+      "mediaType": "application/javascript+module"
+    }
+  ]
+}
