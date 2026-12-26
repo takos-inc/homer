@@ -3,7 +3,7 @@
   "files": [
     {
       "path": "index.mjs",
-      "url": "https://raw.githubusercontent.com/takos-inc/homer/main/deploy/takoform-edge-v2/artifacts/worker/index.mjs",
+      "url": "https://raw.githubusercontent.com/takos-inc/homer/6e8fc8e4630cd8fcf20e1b7f8e9388878e3440c7/deploy/takoform-edge-v2/artifacts/worker/index.mjs",
       "sha256": "7c2fc95f0911dfb8ba7b213ee274cab9fa14fe09d6066b7696b4f363a83a218b",
       "mediaType": "application/javascript+module"
     }
