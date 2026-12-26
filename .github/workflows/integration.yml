@@ -32,3 +32,5 @@ jobs:
     - 
       name: Check code style & potentential issues
       run: pnpm lint
+    - name: Verify immutable Edge artifacts
+      run: pnpm test:edge-artifacts
